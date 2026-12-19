@@ -1,0 +1,60 @@
+/* Hallmark · shape: app screen · genre: modern-minimal · theme: custom
+ * paper: winter sky · accent: blue ink · display: Onest · body: Onest
+ * nav: application rail · signature: lesson list · states: demo, active, complete, empty
+ * axes: light/grotesk/cool · posture: full palette · modes: light+dark · v2.0.0 */
+/* Hallmark · pre-emit critique: P5 H4 E4 S5 R4 V5 · weakest: R, removed duplicate status counters */
+:root {
+  --space-one: 1px; --space-3xs: 2px; --space-3: 3px; --space-2xs: 4px; --space-5: 5px; --space-6: 6px; --space-7: 7px; --space-xs: 8px; --space-9: 9px; --space-10: 10px; --space-11: 11px; --space-sm: 12px; --space-13: 13px; --space-14: 14px; --space-15: 15px; --space-md: 16px; --space-18: 18px; --space-20: 20px; --space-22: 22px; --space-lg: 24px; --space-26: 26px; --space-28: 28px; --space-30: 30px; --space-32: 32px; --space-34: 34px; --space-36: 36px; --space-38: 38px; --space-xl: 40px; --space-44: 44px; --space-48: 48px; --space-52: 52px; --space-56: 56px; --space-60: 60px; --space-2xl: 64px; --space-68: 68px; --space-72: 72px; --space-76: 76px; --space-80: 80px; --space-88: 88px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs:.75rem; --text-sm:.875rem; --text-md:1rem; --text-lg:1.2rem; --text-xl:1.44rem;
+  --ease-out:cubic-bezier(.23,1,.32,1); --ease-in-out:cubic-bezier(.65,0,.35,1);
+  --dur-micro:140ms; --dur-short:200ms;
+  --font-body:"Onest",system-ui,sans-serif;
+  --font-display:var(--font-body);
+  --color-paper:#f5f7fb; --color-paper-2:#ffffff; --color-paper-3:#ebeff7;
+  --color-ink:#182338; --color-ink-2:#415066; --color-muted:#617088; --color-rule:#e4e9f0;
+  --color-field:#dceaff; --color-focus:#234fd4; --color-accent:#335edb; --color-accent-ink:#ffffff;
+  --color-alt:#2955ca; --color-soft:#eaf1ff; --color-selected:#f0f5ff;
+  --color-notice:#d6412b; --color-check:#8491a5; --color-success:#138362; --color-good:#e1f5ed;
+  --color-urgent:#a54321; --color-soon:#fff0e0;
+  --single-shadow:0 2px 3px rgba(34,50,76,.035);
+  --shade:rgb(12 25 42 / .38);
+  --math:#305ac5; --math-bg:#e8f0ff;
+  --lang:#0c785a; --lang-bg:#daf6ec;
+  --physics:#7141bf; --physics-bg:#ede5ff;
+  --history:#ab5513; --history-bg:#fff0d9;
+  --english:#b63567; --english-bg:#fce3ee;
+  --cs:#126d8d; --cs-bg:#dff3fb;
+  --geography:#407736; --geography-bg:#e1f4dd;
+  --radius-card:20px; --button-radius:12px; --page:1520px; --gutter:36px;
+  --hair:1px solid var(--color-rule);
+  --ink:var(--color-ink); --secondary:var(--color-ink-2); --muted:var(--color-muted);
+  --bg:var(--color-paper); --surface:var(--color-paper-2); --hover:var(--color-paper-3);
+  --accent:var(--color-accent); --on:var(--color-accent-ink); --text-accent:var(--color-alt);
+  --soft:var(--color-soft); --rule:var(--color-rule); --focus:var(--color-focus);
+  color-scheme:light;
+}
+:root[data-mode="dark"] {
+  color-scheme:dark;
+  --color-paper:#111825; --color-paper-2:#1b2535; --color-paper-3:#28364b;
+  --color-ink:#eff4ff; --color-ink-2:#c5d2e5; --color-muted:#a1b1c8; --color-rule:#303e52;
+  --color-field:#0a2254; --color-focus:#a3c7ff; --color-accent:#99b8ff; --color-accent-ink:#11203c;
+  --color-alt:#a5c4ff; --color-soft:#263e66; --color-selected:#203454;
+  --color-notice:#ff8b77; --color-check:#8192ad; --color-success:#83ddbe; --color-good:#163f3d;
+  --color-urgent:#ffbc9d; --color-soon:#54321f;
+  --single-shadow:none;
+  --shade:rgb(1 6 16 / .65);
+  --math:#aac4ff; --math-bg:#2b426d;
+  --lang:#87e3c7; --lang-bg:#1b443c;
+  --physics:#cdadff; --physics-bg:#473460;
+  --history:#ffbe86; --history-bg:#533725;
+  --english:#ffb0cc; --english-bg:#502c46;
+  --cs:#8cdaff; --cs-bg:#16435a;
+  --geography:#b2ec9f; --geography-bg:#2a4a35;
+}
+.math{--subject:var(--math);--tint:var(--math-bg)}
+.lang{--subject:var(--lang);--tint:var(--lang-bg)}
+.physics{--subject:var(--physics);--tint:var(--physics-bg)}
+.history{--subject:var(--history);--tint:var(--history-bg)}
+.english{--subject:var(--english);--tint:var(--english-bg)}
+.cs{--subject:var(--cs);--tint:var(--cs-bg)}
+.geography{--subject:var(--geography);--tint:var(--geography-bg)}

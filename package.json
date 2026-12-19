@@ -1,0 +1,19 @@
+{
+  "name": "student-os-concepts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Четыре интерактивных прототипа главной страницы Student OS",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node tests/run.mjs chrome",
+    "test:edge": "node tests/run.mjs msedge",
+    "test:firefox": "node tests/run.mjs firefox",
+    "test:webkit": "node tests/run.mjs webkit",
+    "screens": "node src/capture.mjs"
+  },
+  "devDependencies": {
+    "lucide-static": "1.94.0",
+    "playwright": "1.66.1",
+    "sharp": "0.35.6"
+  }
+}

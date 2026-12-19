@@ -1,0 +1,1198 @@
+<!doctype html>
+<html lang="kk" data-mode="dark" data-concept="focus">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Зейін | Student OS</title>
+<meta name="description" content="Айбарға арналған Student OS басты бетінің үлгісі. Кесте мен тапсырмалар мысал ретінде берілген.">
+<link rel="icon" href="media/mark.svg" type="image/svg+xml">
+<script>
+const doc = document.documentElement
+const mode = new URLSearchParams(location.search).get('theme')
+if (['dark','light'].includes(mode)) doc.dataset.mode=mode
+doc.classList.add('js')
+</script>
+<link rel="stylesheet" href="styles/font.css">
+<link rel="stylesheet" href="styles/tokens.css">
+<link rel="stylesheet" href="styles/base.css">
+<link rel="stylesheet" href="styles/items.css">
+<link rel="stylesheet" href="styles/focus.css">
+<link rel="stylesheet" href="styles/sheets.css">
+<script defer src="demo.js"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true" width="0" height="0"><defs><symbol id="ico-moon" viewBox="0 0 24 24"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></symbol><symbol id="ico-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4" />
+  <path d="M12 2v2" />
+  <path d="M12 20v2" />
+  <path d="m4.93 4.93 1.41 1.41" />
+  <path d="m17.66 17.66 1.41 1.41" />
+  <path d="M2 12h2" />
+  <path d="M20 12h2" />
+  <path d="m6.34 17.66-1.41 1.41" />
+  <path d="m19.07 4.93-1.41 1.41" /></symbol><symbol id="ico-bell" viewBox="0 0 24 24"><path d="M10.268 21a2 2 0 0 0 3.464 0" />
+  <path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326" /></symbol><symbol id="ico-search" viewBox="0 0 24 24"><path d="m21 21-4.34-4.34" />
+  <circle cx="11" cy="11" r="8" /></symbol><symbol id="ico-menu" viewBox="0 0 24 24"><path d="M4 5h16" />
+  <path d="M4 12h16" />
+  <path d="M4 19h16" /></symbol><symbol id="ico-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <circle cx="12" cy="12" r="6" />
+  <circle cx="12" cy="12" r="2" /></symbol><symbol id="ico-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5" /></symbol><symbol id="ico-play" viewBox="0 0 24 24"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="ico-audio-lines" viewBox="0 0 24 24"><path d="M2 10v3" />
+  <path d="M6 6v11" />
+  <path d="M10 3v18" />
+  <path d="M14 8v7" />
+  <path d="M18 5v13" />
+  <path d="M22 10v3" /></symbol><symbol id="ico-calendar-days" viewBox="0 0 24 24"><path d="M8 2v3" />
+  <path d="M16 2v3" />
+  <rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M3 9h18" />
+  <path d="M8 13h.01" />
+  <path d="M12 13h.01" />
+  <path d="M16 13h.01" />
+  <path d="M8 17h.01" />
+  <path d="M12 17h.01" />
+  <path d="M16 17h.01" /></symbol><symbol id="ico-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol><symbol id="ico-circle-dashed" viewBox="0 0 24 24"><path d="M10.1 2.182a10 10 0 0 1 3.8 0" />
+  <path d="M13.9 21.818a10 10 0 0 1-3.8 0" />
+  <path d="M17.609 3.721a10 10 0 0 1 2.69 2.7" />
+  <path d="M2.182 13.9a10 10 0 0 1 0-3.8" />
+  <path d="M20.279 17.609a10 10 0 0 1-2.7 2.69" />
+  <path d="M21.818 10.1a10 10 0 0 1 0 3.8" />
+  <path d="M3.721 6.391a10 10 0 0 1 2.7-2.69" />
+  <path d="M6.391 20.279a10 10 0 0 1-2.69-2.7" /></symbol><symbol id="ico-pause" viewBox="0 0 24 24"><rect x="14" y="3" width="5" height="18" rx="1" />
+  <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="ico-rotate-ccw" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" /></symbol><symbol id="ico-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3" />
+  <path d="M21 8V5a2 2 0 0 0-2-2h-3" />
+  <path d="M3 16v3a2 2 0 0 0 2 2h3" />
+  <path d="M16 21h3a2 2 0 0 0 2-2v-3" /></symbol><symbol id="ico-minimize" viewBox="0 0 24 24"><path d="M8 3v3a2 2 0 0 1-2 2H3" />
+  <path d="M21 8h-3a2 2 0 0 1-2-2V3" />
+  <path d="M3 16h3a2 2 0 0 1 2 2v3" />
+  <path d="M16 21v-3a2 2 0 0 1 2-2h3" /></symbol><symbol id="ico-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6" /></symbol><symbol id="ico-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" />
+  <path d="M14 2v5a1 1 0 0 0 1 1h5" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></symbol><symbol id="ico-languages" viewBox="0 0 24 24"><path d="m5 8 6 6" />
+  <path d="m4 14 6-6 2-3" />
+  <path d="M2 5h12" />
+  <path d="M7 2h1" />
+  <path d="m22 22-5-10-5 10" />
+  <path d="M14 18h6" /></symbol><symbol id="ico-sun-moon" viewBox="0 0 24 24"><path d="M12 2v2" />
+  <path d="M14.837 16.385a6 6 0 1 1-7.223-7.222c.624-.147.97.66.715 1.248a4 4 0 0 0 5.26 5.259c.589-.255 1.396.09 1.248.715" />
+  <path d="M16 12a4 4 0 0 0-4-4" />
+  <path d="m19 5-1.256 1.256" />
+  <path d="M20 12h2" /></symbol><symbol id="ico-chart-no-axes-combined" viewBox="0 0 24 24"><path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" /></symbol><symbol id="ico-circle-user-round" viewBox="0 0 24 24"><path d="M17.925 20.056a6 6 0 0 0-11.851.001" />
+  <circle cx="12" cy="11" r="4" />
+  <circle cx="12" cy="12" r="10" /></symbol><symbol id="ico-square-check-big" viewBox="0 0 24 24"><path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344" />
+  <path d="m9 11 3 3L22 4" /></symbol><symbol id="ico-calendar-range" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2" />
+  <path d="M16 2v3" />
+  <path d="M3 9h18" />
+  <path d="M8 2v3" />
+  <path d="M17 13h-6" />
+  <path d="M13 17H7" />
+  <path d="M7 13h.01" />
+  <path d="M17 17h.01" /></symbol><symbol id="ico-clipboard-list" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" />
+  <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" />
+  <path d="M12 11h4" />
+  <path d="M12 16h4" />
+  <path d="M8 11h.01" />
+  <path d="M8 16h.01" /></symbol><symbol id="ico-folders" viewBox="0 0 24 24"><path d="M20 5a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h2.5a1.5 1.5 0 0 1 1.2.6l.6.8a1.5 1.5 0 0 0 1.2.6z" />
+  <path d="M3 8.268a2 2 0 0 0-1 1.738V19a2 2 0 0 0 2 2h11a2 2 0 0 0 1.732-1" /></symbol><symbol id="ico-notebook-text" viewBox="0 0 24 24"><path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <rect width="16" height="20" x="4" y="2" rx="2" />
+  <path d="M9.5 8h5" />
+  <path d="M9.5 12H16" />
+  <path d="M9.5 16H14" /></symbol><symbol id="ico-timer" viewBox="0 0 24 24"><line x1="10" x2="14" y1="2" y2="2" />
+  <line x1="12" x2="15" y1="14" y2="11" />
+  <circle cx="12" cy="14" r="8" /></symbol><symbol id="ico-settings" viewBox="0 0 24 24"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" />
+  <circle cx="12" cy="12" r="3" /></symbol><symbol id="ico-book-open-check" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="m16 12 2 2 4-4" />
+  <path d="M22 6V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2h4.001A2 2 0 0 0 22 17v-1.344" /></symbol><symbol id="ico-radical" viewBox="0 0 24 24"><path d="M3 12h3.28a1 1 0 0 1 .948.684l2.298 7.934a.5.5 0 0 0 .96-.044L13.82 4.771A1 1 0 0 1 14.792 4H21" /></symbol><symbol id="ico-leaf" viewBox="0 0 24 24"><path d="M11 20a10 10 0 0 0 10-10 25.9 25.9 0 0 0-1.04-7.281 1 1 0 0 0-1.755-.325C15.833 5.5 13 5.5 9.8 6.1A7 7 0 0 0 11 20" />
+  <path d="M2 21a5 5 0 0 1 2.911-4.544C7.613 15.212 8.351 15.24 11 13" /></symbol><symbol id="ico-book-open" viewBox="0 0 24 24"><path d="M12 5v16" />
+  <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></symbol><symbol id="ico-earth" viewBox="0 0 24 24"><path d="M21.54 15H17a2 2 0 0 0-2 2v4.54" />
+  <path d="M7 3.34V5a3 3 0 0 0 3 3 2 2 0 0 1 2 2c0 1.1.9 2 2 2a2 2 0 0 0 2-2c0-1.1.9-2 2-2h3.17" />
+  <path d="M11 21.95V18a2 2 0 0 0-2-2 2 2 0 0 1-2-2v-1a2 2 0 0 0-2-2H2.05" />
+  <circle cx="12" cy="12" r="10" /></symbol><symbol id="ico-book-marked" viewBox="0 0 24 24"><path d="M10 2v7.751a.25.25 0 0 0 .407.195l2.28-1.834a.5.5 0 0 1 .627 0l2.28 1.834A.25.25 0 0 0 16 9.751V2" />
+  <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20" /></symbol><symbol id="ico-volleyball" viewBox="0 0 24 24"><path d="M11 7a16 16 20 0 1 10.98 4.362" />
+  <path d="M12 12a13 13 0 0 1-8.66 5" />
+  <path d="M16.83 13.634a16 16 0 0 1-9.267 7.328" />
+  <path d="M20.66 17A13 13 0 0 0 12 12a13 13 0 0 1 0-10" />
+  <path d="M8.17 15.366a16 16 0 0 1-1.713-11.69" />
+  <circle cx="12" cy="12" r="10" /></symbol><symbol id="ico-triangle-right" viewBox="0 0 24 24"><path d="M22 18a2 2 0 0 1-2 2H3c-1.1 0-1.3-.6-.4-1.3L20.4 4.3c.9-.7 1.6-.4 1.6.7Z" /></symbol><symbol id="ico-monitor" viewBox="0 0 24 24"><rect width="20" height="14" x="2" y="3" rx="2" />
+  <line x1="8" x2="16" y1="21" y2="21" />
+  <line x1="12" x2="12" y1="17" y2="21" /></symbol><symbol id="ico-flask-conical" viewBox="0 0 24 24"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" />
+  <path d="M6.453 15h11.094" />
+  <path d="M8.5 2h7" /></symbol><symbol id="ico-landmark" viewBox="0 0 24 24"><path d="M10 18v-7" />
+  <path d="M11.119 2.205a2 2 0 0 1 1.762 0l7.84 3.846A.5.5 0 0 1 20.5 7h-17a.5.5 0 0 1-.22-.949z" />
+  <path d="M14 18v-7" />
+  <path d="M18 18v-7" />
+  <path d="M3 22h18" />
+  <path d="M6 18v-7" /></symbol><symbol id="ico-pen-tool" viewBox="0 0 24 24"><path d="m18 13-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18" />
+  <path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704z" />
+  <path d="m3 3 6.586 6.586" />
+  <circle cx="11" cy="11" r="2" /></symbol><symbol id="ico-atom" viewBox="0 0 24 24"><circle cx="12" cy="12" r="1" />
+  <path d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5" />
+  <path d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5" /></symbol><symbol id="ico-notebook-pen" viewBox="0 0 24 24"><path d="M13.4 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7.4" />
+  <path d="M2 6h4" />
+  <path d="M2 10h4" />
+  <path d="M2 14h4" />
+  <path d="M2 18h4" />
+  <path d="M21.378 5.626a1 1 0 1 0-3.004-3.004l-5.01 5.012a2 2 0 0 0-.506.854l-.837 2.87a.5.5 0 0 0 .62.62l2.87-.837a2 2 0 0 0 .854-.506z" /></symbol><symbol id="ico-circle-check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" />
+  <path d="m16 9-5.5 5.5L8 12" /></symbol><symbol id="ico-circle" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" /></symbol><symbol id="ico-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6" /></symbol><symbol id="ico-x" viewBox="0 0 24 24"><path d="M18 6 6 18" />
+  <path d="m6 6 12 12" /></symbol></defs></svg>
+<a href="#main" class="skip">Мазмұнға өту</a>
+<div class="room">
+  <header class="room-top">
+   <div class="room-tools"><button type="button" data-panel="menu" aria-label="Барлық бөлім" title="Барлық бөлім" class="icon-btn menu-btn"><svg class="ic " width="24" height="24" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-menu"></use></svg></button><button type="button" data-home class="brand" aria-label="Student OS, Басты бет">
+  <svg class="logo" viewBox="0 0 36 36" width="34" height="34" fill="currentColor" aria-hidden="true">
+  <path d="M2 6.3C2 5 3.18 4.13 4.4 4.59L14.9 8.6a3 3 0 0 1 1.9 2.8v20.25L4.7 27.07A4.13 4.13 0 0 1 2 23.2z"/>
+  <path d="M19.2 11.4a3 3 0 0 1 1.9-2.8l10.5-4c1.22-.47 2.4.4 2.4 1.7v5.18c0 1.56-.95 2.9-2.4 3.48l-12.4 4.7z"/>
+  <path d="M19.2 22.45 34 16.82v6.38a4.13 4.13 0 0 1-2.7 3.87l-12.1 4.58z"/>
+  </svg>Student OS</button></div>
+   <button class="date-btn" type="button" data-panel="calendar"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><time datetime="2026-10-14">14 қазан, сәрсенбі</time><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-down"></use></svg></button>
+   <div class="tools"><button type="button" class="language" data-lang="ru" lang="ru" title="Перейти на русский">Рус</button><button type="button" data-mode-toggle class="icon-btn theme-switch" title="Тақырыпты өзгерту" aria-label="Тақырыпты өзгерту"><svg class="ic night" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-moon"></use></svg><svg class="ic sun" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-sun"></use></svg></button><button type="button" data-panel="inbox" aria-label="Хабарламалар" title="Хабарламалар" class="icon-btn bell"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-bell"></use></svg></button><button type="button" data-panel="profile" class="profile tiny"><img class="avatar" width="40" height="40" src="media/avatar.webp" alt="Профилім"></button></div>
+  </header>
+  <main id="main" tabindex="-1">
+   <section class="study">
+    <h1 class="sr">Оқу уақыты</h1>
+    <div class="scene" aria-hidden="true"></div>
+    <div class="time-space">
+     <div class="clock-face">
+    <div class="modes" role="group" aria-label="Таймер режимі">
+      <button type="button" data-min="25" aria-pressed="true">Зейін</button><button type="button" data-min="5" aria-pressed="false">Үзіліс</button><button type="button" data-min="15" aria-pressed="false">Ұзақ үзіліс</button>
+    </div>
+    <div class="clock-value" role="timer" aria-label="Pomodoro" data-clock>25:00</div>
+    <button type="button" class="timer-task" data-panel="pick"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-dashed"></use></svg><span data-current-task>№ 124, 125 есептерді шығару</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-down"></use></svg></button>
+    <div class="start-controls">
+    <button type="button" class="primary start-btn ts-button" data-play><svg class="ic play-icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic pause-icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pause"></use></svg><span>Бастау</span></button>
+    <button type="button" data-reset aria-label="Таймерді қалпына келтіру" title="Таймерді қалпына келтіру" class="icon-btn reset"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-rotate-ccw"></use></svg></button>
+  </div>
+  </div>
+    </div>
+    <button type="button" class="room-toggle" aria-label="Тек таймер" aria-pressed="false" data-room>
+      <svg class="ic bigger" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-maximize"></use></svg><svg class="ic smaller" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-minimize"></use></svg>
+      <span>Тек таймер</span>
+    </button>
+   </section>
+   <div class="notebook">
+    <section class="queue">
+     <div class="room-nav" role="group" aria-label="Тапсырмалар мен материалдар">
+      <button type="button" data-queue="tasks" aria-pressed="true">Тапсырмалар</button><button type="button" data-queue="schedule" aria-pressed="false">Кесте</button><button type="button" data-queue="notes" aria-pressed="false">Жазбалар</button>
+      <button type="button" data-panel="tasks" aria-label="Тапсырмалар" title="Тапсырмалар" class="icon-btn room-more more"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button>
+     </div>
+     <div data-queue-page="tasks">
+       <ul class="task-list"><li class="task-row " data-job="0">
+  <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+  <button type="button" class="job-body" data-pick="0" aria-pressed="true"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+  <span class="job-due">25 мин</span>
+  <button type="button" class="icon-btn choose" data-pick="0" aria-label="Таймерге • № 124, 125 есептерді шығару" aria-pressed="true"><svg class="ic play-icon" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic audio-lines" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-audio-lines"></use></svg></button>
+ </li><li class="task-row " data-job="1">
+  <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+  <button type="button" class="job-body" data-pick="1" aria-pressed="false"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+  <span class="job-due">30 мин</span>
+  <button type="button" class="icon-btn choose" data-pick="1" aria-label="Таймерге • «My city» эссесін жазу" aria-pressed="false"><svg class="ic play-icon" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic audio-lines" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-audio-lines"></use></svg></button>
+ </li><li class="task-row " data-job="2">
+  <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+  <button type="button" class="job-body" data-pick="2" aria-pressed="false"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta">Физика</small></button>
+  <span class="job-due">20 мин</span>
+  <button type="button" class="icon-btn choose" data-pick="2" aria-label="Таймерге • Ньютон заңдарын қайталау" aria-pressed="false"><svg class="ic play-icon" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic audio-lines" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-audio-lines"></use></svg></button>
+ </li><li class="task-row checked" data-job="3">
+  <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+  <button type="button" class="job-body" data-pick="3" aria-pressed="false"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+  <span class="job-due">15 мин</span>
+  <button type="button" class="icon-btn choose" data-pick="3" aria-label="Таймерге • § 8 бойынша кестені толтыру" aria-pressed="false"><svg class="ic play-icon" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic audio-lines" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-audio-lines"></use></svg></button>
+ </li></ul>
+     </div>
+     <div data-queue-page="schedule" hidden>
+      <p class="quiet-date">Ертеңгі сабақтар, 15 қазан</p>
+      <ol class="agenda"><li class="lesson english">
+      <button type="button" data-panel="lesson-3-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson math">
+      <button type="button" data-panel="lesson-3-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        
+        <span class="lesson-info"><strong>География</strong><small>209-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        
+        <span class="lesson-info"><strong>Биология</strong><small>206-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson english">
+      <button type="button" data-panel="lesson-3-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        
+        <span class="lesson-info"><strong>Әдебиет</strong><small>215-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-3-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        
+        <span class="lesson-info"><strong>Дене шынықтыру</strong><small>Спортзал</small></span>
+        
+      </button>
+    </li></ol>
+     </div>
+     <div data-queue-page="notes" hidden>
+      <button type="button" class="result-row" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-file-text"></use></svg><span>Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button type="button" class="result-row" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-file-text"></use></svg><span>Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button type="button" class="result-row" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-file-text"></use></svg><span>Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button type="button" class="result-row" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-file-text"></use></svg><span>First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button>
+     </div>
+    </section>
+    <section class="study-goals">
+     <div class="section-title"><h2>БЖБ мен ТЖБ-ға дайындық</h2><button type="button" data-panel="exams" aria-label="БЖБ және ТЖБ" title="БЖБ және ТЖБ" class="icon-btn  more"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></div>
+     <button type="button" class="revision" data-panel="exam-0">
+       <span class="rev-label"><span>Физика <b>БЖБ</b></span><time>16 қазан</time></span>
+       <span class="rev-topic"><span>Динамика</span><span>2 / 3</span></span>
+       <span class="track"><span style="--progress:0.6666666666666666"></span></span>
+     </button><button type="button" class="revision" data-panel="exam-1">
+       <span class="rev-label"><span>Алгебра <b>ТЖБ</b></span><time>20 қазан</time></span>
+       <span class="rev-topic"><span>Функциялар және олардың графиктері</span><span>1 / 4</span></span>
+       <span class="track"><span style="--progress:0.25"></span></span>
+     </button>
+     <button type="button" class="room-goal" data-panel="goals"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-target"></use></svg><span>Аптадағы зейін уақыты</span><b>5 сағаттың 3 сағаты</b></button>
+    </section>
+   </div>
+  </main>
+ </div>
+<dialog class="sheet" aria-labelledby="sheet-title">
+  <header class="sheet-head">
+   <button type="button" data-sheet-back aria-label="Артқа" title="Артқа" class="icon-btn back-btn"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-left"></use></svg></button>
+   <h2 id="sheet-title" tabindex="-1"></h2>
+   <button type="button" data-sheet-close aria-label="Жабу" title="Жабу" class="icon-btn close-btn"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-x"></use></svg></button>
+  </header>
+  <div class="sheet-body"></div>
+ </dialog>
+ <div class="sr" role="status" id="status"></div>
+ <template id="s-settings" data-name="Баптаулар"><div class="person"><img class="avatar" width="40" height="40" src="media/avatar.webp" alt=""><div>Айбар<small>10 «А» сыныбы</small></div></div><div class="sheet-option"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span>Тіл</span><div class="option-set"><button type="button" lang="ru" data-lang="ru" aria-pressed="false">Рус</button><button type="button" lang="kk" data-lang="kk" aria-pressed="true">Қаз</button></div></div><div class="sheet-option"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-sun-moon"></use></svg><span>Тақырып</span><div class="option-set">
+  <button type="button" data-set-theme="light">Ашық</button><button type="button" data-set-theme="dark">Қараңғы</button></div></div>
+  <button class="sheet-line" type="button" data-panel="goals"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-target"></use></svg><span class="line-main">Мақсаттарым</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chart-no-axes-combined"></use></svg><span class="line-main">Бағалар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><p class="demo-explain">Бұл үлгілік профиль. Сабақтар, тапсырмалар мен бағалар мысал ретінде берілген. Бетті жаңартқанда белгілер жойылады.</p></template>
+<template id="s-profile" data-name="Профилім"><div class="person"><img class="avatar" width="40" height="40" src="media/avatar.webp" alt=""><div>Айбар<small>10 «А» сыныбы</small></div></div><div class="sheet-option"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span>Тіл</span><div class="option-set"><button type="button" lang="ru" data-lang="ru" aria-pressed="false">Рус</button><button type="button" lang="kk" data-lang="kk" aria-pressed="true">Қаз</button></div></div><div class="sheet-option"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-sun-moon"></use></svg><span>Тақырып</span><div class="option-set">
+  <button type="button" data-set-theme="light">Ашық</button><button type="button" data-set-theme="dark">Қараңғы</button></div></div>
+  <button class="sheet-line" type="button" data-panel="goals"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-target"></use></svg><span class="line-main">Мақсаттарым</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chart-no-axes-combined"></use></svg><span class="line-main">Бағалар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><p class="demo-explain">Бұл үлгілік профиль. Сабақтар, тапсырмалар мен бағалар мысал ретінде берілген. Бетті жаңартқанда белгілер жойылады.</p></template>
+<template id="s-menu" data-name="Барлық бөлім"><div class="line-list"><button class="sheet-line" type="button" data-panel="profile"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-user-round"></use></svg><span class="line-main">Профилім</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="tasks"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-square-check-big"></use></svg><span class="line-main">Тапсырмалар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="calendar"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-range"></use></svg><span class="line-main">Күнтізбе</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="exams"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-clipboard-list"></use></svg><span class="line-main">БЖБ және ТЖБ</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chart-no-axes-combined"></use></svg><span class="line-main">Бағалар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subjects"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-folders"></use></svg><span class="line-main">Пәндер</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="notes"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Жазбалар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="goals"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-target"></use></svg><span class="line-main">Мақсаттарым</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Зейін</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="search"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-search"></use></svg><span class="line-main">Іздеу</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="settings"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-settings"></use></svg><span class="line-main">Баптаулар</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></div></template>
+<template id="s-inbox" data-name="Хабарламалар"><button class="sheet-line" type="button" data-panel="exam-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-clipboard-list"></use></svg><span class="line-main">Физикадан БЖБ-ға екі күн қалды<small>Ньютон заңдарын қайтала</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button>
+  <button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Алгебрадан жаңа баға<small>Сынып жұмысына 10 балдан 9 балл</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-schedule" data-name="Сабақ кестесі"><div class="sheet-days" role="group" aria-label="Қазан"><button type="button" class="sheet-day" data-sheet-day="0" aria-pressed="false">Дс<b>12</b></button><button type="button" class="sheet-day" data-sheet-day="1" aria-pressed="false">Сс<b>13</b></button><button type="button" class="sheet-day" data-sheet-day="2" aria-pressed="true">Ср<b>14</b></button><button type="button" class="sheet-day" data-sheet-day="3" aria-pressed="false">Бс<b>15</b></button><button type="button" class="sheet-day" data-sheet-day="4" aria-pressed="false">Жм<b>16</b></button></div>
+  <section data-sheet-date="0" hidden><h3>12 қазан, дүйсенбі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-0-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson geography past">
+      <button type="button" data-panel="lesson-0-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span>
+        <span class="lesson-info"><strong>Биология</strong><small>206-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson english past">
+      <button type="button" data-panel="lesson-0-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson geography past">
+      <button type="button" data-panel="lesson-0-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span>
+        <span class="lesson-info"><strong>География</strong><small>209-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson english past">
+      <button type="button" data-panel="lesson-0-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span>
+        <span class="lesson-info"><strong>Әдебиет</strong><small>215-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson history past">
+      <button type="button" data-panel="lesson-0-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span>
+        <span class="lesson-info"><strong>Дене шынықтыру</strong><small>Спортзал</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li></ol></section><section data-sheet-date="1" hidden><h3>13 қазан, сейсенбі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-1-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span>
+        <span class="lesson-info"><strong>Геометрия</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-1-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson cs past">
+      <button type="button" data-panel="lesson-1-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span>
+        <span class="lesson-info"><strong>Информатика</strong><small>401-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson physics past">
+      <button type="button" data-panel="lesson-1-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span>
+        <span class="lesson-info"><strong>Химия</strong><small>306-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson history past">
+      <button type="button" data-panel="lesson-1-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-1-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span>
+        <span class="lesson-info"><strong>Орыс тілі</strong><small>212-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li></ol></section><section data-sheet-date="2" ><h3>14 қазан, сәрсенбі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-2-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-2-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson physics current">
+      <button type="button" data-panel="lesson-2-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span>
+        <span class="lesson-info"><strong>Физика</strong><small>305-каб.</small></span>
+        <span class="on-air">Қазір</span>
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-2-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson english">
+      <button type="button" data-panel="lesson-2-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson cs">
+      <button type="button" data-panel="lesson-2-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span>
+        <span class="lesson-info"><strong>Информатика</strong><small>401-каб.</small></span>
+        
+      </button>
+    </li></ol></section><section data-sheet-date="3" hidden><h3>15 қазан, бейсенбі</h3><ol class="agenda"><li class="lesson english">
+      <button type="button" data-panel="lesson-3-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson math">
+      <button type="button" data-panel="lesson-3-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span>
+        <span class="lesson-info"><strong>География</strong><small>209-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span>
+        <span class="lesson-info"><strong>Биология</strong><small>206-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson english">
+      <button type="button" data-panel="lesson-3-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span>
+        <span class="lesson-info"><strong>Әдебиет</strong><small>215-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-3-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span>
+        <span class="lesson-info"><strong>Дене шынықтыру</strong><small>Спортзал</small></span>
+        
+      </button>
+    </li></ol></section><section data-sheet-date="4" hidden><h3>16 қазан, жұма</h3><ol class="agenda"><li class="lesson lang">
+      <button type="button" data-panel="lesson-4-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson physics">
+      <button type="button" data-panel="lesson-4-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span>
+        <span class="lesson-info"><strong>Химия</strong><small>306-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson math">
+      <button type="button" data-panel="lesson-4-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span>
+        <span class="lesson-info"><strong>Геометрия</strong><small>302-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson physics">
+      <button type="button" data-panel="lesson-4-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span>
+        <span class="lesson-info"><strong>Физика</strong><small>305-каб.</small></span>
+        <span class="exam-type">БЖБ</span>
+      </button>
+    </li><li class="lesson lang">
+      <button type="button" data-panel="lesson-4-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span>
+        <span class="lesson-info"><strong>Орыс тілі</strong><small>212-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-4-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        
+      </button>
+    </li></ol></section>
+  <button class="sheet-line" type="button" data-panel="calendar"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-range"></use></svg><span class="line-main">Күнтізбе</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-calendar" data-name="Күнтізбе"><div class="calendar-page">
+   <h3>Қазан 2026</h3>
+   <div class="cal"><span>Дс</span><span>Сс</span><span>Ср</span><span>Бс</span><span>Жм</span><span>Сб</span><span>Жс</span><span></span><span></span><span></span><button type="button" data-panel="date-1" class="cal-n  " aria-label="1 қазан">1</button><button type="button" data-panel="date-2" class="cal-n  " aria-label="2 қазан">2</button><button type="button" data-panel="date-3" class="cal-n  " aria-label="3 қазан">3</button><button type="button" data-panel="date-4" class="cal-n  " aria-label="4 қазан">4</button><button type="button" data-panel="date-5" class="cal-n  " aria-label="5 қазан">5</button><button type="button" data-panel="date-6" class="cal-n  " aria-label="6 қазан">6</button><button type="button" data-panel="date-7" class="cal-n  " aria-label="7 қазан">7</button><button type="button" data-panel="date-8" class="cal-n  " aria-label="8 қазан">8</button><button type="button" data-panel="date-9" class="cal-n  " aria-label="9 қазан">9</button><button type="button" data-panel="date-10" class="cal-n  " aria-label="10 қазан">10</button><button type="button" data-panel="date-11" class="cal-n  " aria-label="11 қазан">11</button><button type="button" data-panel="date-12" class="cal-n  " aria-label="12 қазан">12</button><button type="button" data-panel="date-13" class="cal-n  " aria-label="13 қазан">13</button><button type="button" data-panel="date-14" class="cal-n selected " aria-label="14 қазан">14</button><button type="button" data-panel="date-15" class="cal-n  " aria-label="15 қазан">15</button><button type="button" data-panel="date-16" class="cal-n  with-exam" aria-label="16 қазан">16</button><button type="button" data-panel="date-17" class="cal-n  " aria-label="17 қазан">17</button><button type="button" data-panel="date-18" class="cal-n  " aria-label="18 қазан">18</button><button type="button" data-panel="date-19" class="cal-n  " aria-label="19 қазан">19</button><button type="button" data-panel="date-20" class="cal-n  with-exam" aria-label="20 қазан">20</button><button type="button" data-panel="date-21" class="cal-n  " aria-label="21 қазан">21</button><button type="button" data-panel="date-22" class="cal-n  with-exam" aria-label="22 қазан">22</button><button type="button" data-panel="date-23" class="cal-n  " aria-label="23 қазан">23</button><button type="button" data-panel="date-24" class="cal-n  " aria-label="24 қазан">24</button><button type="button" data-panel="date-25" class="cal-n  " aria-label="25 қазан">25</button><button type="button" data-panel="date-26" class="cal-n  " aria-label="26 қазан">26</button><button type="button" data-panel="date-27" class="cal-n  " aria-label="27 қазан">27</button><button type="button" data-panel="date-28" class="cal-n  " aria-label="28 қазан">28</button><button type="button" data-panel="date-29" class="cal-n  " aria-label="29 қазан">29</button><button type="button" data-panel="date-30" class="cal-n  " aria-label="30 қазан">30</button><button type="button" data-panel="date-31" class="cal-n  " aria-label="31 қазан">31</button></div>
+  </div><section class="sheet-section"><h3>БЖБ және ТЖБ</h3><button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span></button><button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button><button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button></section></template>
+<template id="s-date-1" data-name="1 қазан, бейсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-2" data-name="2 қазан, жұма"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-3" data-name="3 қазан, сенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-4" data-name="4 қазан, жексенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-5" data-name="5 қазан, дүйсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-6" data-name="6 қазан, сейсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-7" data-name="7 қазан, сәрсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-8" data-name="8 қазан, бейсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-9" data-name="9 қазан, жұма"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-10" data-name="10 қазан, сенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-11" data-name="11 қазан, жексенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-12" data-name="12 қазан, дүйсенбі"><section class="sheet-section"><h3>Сабақ кестесі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-0-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson geography past">
+      <button type="button" data-panel="lesson-0-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span>
+        <span class="lesson-info"><strong>Биология</strong><small>206-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson english past">
+      <button type="button" data-panel="lesson-0-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson geography past">
+      <button type="button" data-panel="lesson-0-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span>
+        <span class="lesson-info"><strong>География</strong><small>209-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson english past">
+      <button type="button" data-panel="lesson-0-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span>
+        <span class="lesson-info"><strong>Әдебиет</strong><small>215-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson history past">
+      <button type="button" data-panel="lesson-0-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span>
+        <span class="lesson-info"><strong>Дене шынықтыру</strong><small>Спортзал</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li></ol></section></template>
+<template id="s-date-13" data-name="13 қазан, сейсенбі"><section class="sheet-section"><h3>Сабақ кестесі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-1-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span>
+        <span class="lesson-info"><strong>Геометрия</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-1-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson cs past">
+      <button type="button" data-panel="lesson-1-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span>
+        <span class="lesson-info"><strong>Информатика</strong><small>401-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson physics past">
+      <button type="button" data-panel="lesson-1-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span>
+        <span class="lesson-info"><strong>Химия</strong><small>306-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson history past">
+      <button type="button" data-panel="lesson-1-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-1-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span>
+        <span class="lesson-info"><strong>Орыс тілі</strong><small>212-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li></ol></section></template>
+<template id="s-date-14" data-name="14 қазан, сәрсенбі"><section class="sheet-section"><h3>Сабақ кестесі</h3><ol class="agenda"><li class="lesson math past">
+      <button type="button" data-panel="lesson-2-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson lang past">
+      <button type="button" data-panel="lesson-2-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        <svg class="ic finished" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg>
+      </button>
+    </li><li class="lesson physics current">
+      <button type="button" data-panel="lesson-2-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span>
+        <span class="lesson-info"><strong>Физика</strong><small>305-каб.</small></span>
+        <span class="on-air">Қазір</span>
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-2-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson english">
+      <button type="button" data-panel="lesson-2-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson cs">
+      <button type="button" data-panel="lesson-2-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span>
+        <span class="lesson-info"><strong>Информатика</strong><small>401-каб.</small></span>
+        
+      </button>
+    </li></ol></section></template>
+<template id="s-date-15" data-name="15 қазан, бейсенбі"><section class="sheet-section"><h3>Сабақ кестесі</h3><ol class="agenda"><li class="lesson english">
+      <button type="button" data-panel="lesson-3-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span>
+        <span class="lesson-info"><strong>Ағылшын тілі</strong><small>312-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson math">
+      <button type="button" data-panel="lesson-3-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span>
+        <span class="lesson-info"><strong>Алгебра</strong><small>302-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span>
+        <span class="lesson-info"><strong>География</strong><small>209-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson geography">
+      <button type="button" data-panel="lesson-3-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span>
+        <span class="lesson-info"><strong>Биология</strong><small>206-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson english">
+      <button type="button" data-panel="lesson-3-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span>
+        <span class="lesson-info"><strong>Әдебиет</strong><small>215-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-3-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span>
+        <span class="lesson-info"><strong>Дене шынықтыру</strong><small>Спортзал</small></span>
+        
+      </button>
+    </li></ol></section><section class="sheet-section"><h3>Осы күнге дейін тапсыру</h3><ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section></template>
+<template id="s-date-16" data-name="16 қазан, жұма"><section class="sheet-section"><h3>Сабақ кестесі</h3><ol class="agenda"><li class="lesson lang">
+      <button type="button" data-panel="lesson-4-0">
+        <span class="slot"><time>08:00</time><time>08:45</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақ тілі</strong><small>214-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson physics">
+      <button type="button" data-panel="lesson-4-1">
+        <span class="slot"><time>08:55</time><time>09:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span>
+        <span class="lesson-info"><strong>Химия</strong><small>306-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson math">
+      <button type="button" data-panel="lesson-4-2">
+        <span class="slot"><time>09:55</time><time>10:40</time></span>
+        <span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span>
+        <span class="lesson-info"><strong>Геометрия</strong><small>302-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson physics">
+      <button type="button" data-panel="lesson-4-3">
+        <span class="slot"><time>10:55</time><time>11:40</time></span>
+        <span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span>
+        <span class="lesson-info"><strong>Физика</strong><small>305-каб.</small></span>
+        <span class="exam-type">БЖБ</span>
+      </button>
+    </li><li class="lesson lang">
+      <button type="button" data-panel="lesson-4-4">
+        <span class="slot"><time>11:50</time><time>12:35</time></span>
+        <span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span>
+        <span class="lesson-info"><strong>Орыс тілі</strong><small>212-каб.</small></span>
+        
+      </button>
+    </li><li class="lesson history">
+      <button type="button" data-panel="lesson-4-5">
+        <span class="slot"><time>12:40</time><time>13:25</time></span>
+        <span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span>
+        <span class="lesson-info"><strong>Қазақстан тарихы</strong><small>208-каб.</small></span>
+        
+      </button>
+    </li></ol></section><section class="sheet-section"><h3>БЖБ және ТЖБ</h3><button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span></button></section><section class="sheet-section"><h3>Осы күнге дейін тапсыру</h3><ul class="task-list"><li data-job="2" class="task-row physics">
+      <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-2"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta">Физика</small></button>
+      <span class="job-due">16 қазан</span>
+    </li><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section></template>
+<template id="s-date-17" data-name="17 қазан, сенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-18" data-name="18 қазан, жексенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-19" data-name="19 қазан, дүйсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-20" data-name="20 қазан, сейсенбі"><section class="sheet-section"><h3>БЖБ және ТЖБ</h3><button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button></section></template>
+<template id="s-date-21" data-name="21 қазан, сәрсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-22" data-name="22 қазан, бейсенбі"><section class="sheet-section"><h3>БЖБ және ТЖБ</h3><button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button></section></template>
+<template id="s-date-23" data-name="23 қазан, жұма"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-24" data-name="24 қазан, сенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-25" data-name="25 қазан, жексенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-26" data-name="26 қазан, дүйсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-27" data-name="27 қазан, сейсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-28" data-name="28 қазан, сәрсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-29" data-name="29 қазан, бейсенбі"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-30" data-name="30 қазан, жұма"><p class="readable">Үлгіде бұл күнге жазба жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-date-31" data-name="31 қазан, сенбі"><p class="readable">Демалыс күні. Кестеде сабақ жоқ.</p><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Оқу аптасы<small>12 қазаннан 16 қазанға дейін</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-alg" data-name="Алгебра"><div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span><span>Кері функциялар<small>302-каб.</small></span></div>
+    <button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-kaz" data-name="Қазақ тілі"><div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span><span>Мәдени мұра<small>214-каб.</small></span></div>
+    <button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    
+    <button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-phy" data-name="Физика"><div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span><span>Ньютон заңдары<small>305-каб.</small></span></div>
+    <button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="2" class="task-row physics">
+      <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-2"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta">Физика</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>9 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-his" data-name="Қазақстан тарихы"><div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span><span>Ұлы Жібек жолы<small>208-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-eng" data-name="Ағылшын тілі"><div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span><span>Conditionals<small>312-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-cs" data-name="Информатика"><div class="subject-detail"><span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span><span>Python тіліндегі циклдер<small>401-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-6"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">For циклі<small>Информатика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-geo" data-name="География"><div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span><span>Табиғат зоналары<small>209-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-bio" data-name="Биология"><div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span><span>Жасушаның құрылысы<small>206-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-chem" data-name="Химия"><div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span><span>Химиялық байланыс<small>306-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-geom" data-name="Геометрия"><div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span><span>Айқас түзулер<small>302-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-lit" data-name="Әдебиет"><div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span><span>Абай лирикасы<small>215-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-sport" data-name="Дене шынықтыру"><div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span><span>Волейбол<small>Спортзал</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subject-rus" data-name="Орыс тілі"><div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span><span>Құрмалас сөйлемдер<small>212-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-0" data-name="Алгебра"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>08:00-08:45</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span><span>Кері функциялар<small>302-каб.</small></span></div>
+    <button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-1" data-name="Биология"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>08:55-09:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span><span>Жасушаның құрылысы<small>206-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-2" data-name="Ағылшын тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>09:55-10:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span><span>Conditionals<small>312-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-3" data-name="География"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>10:55-11:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span><span>Табиғат зоналары<small>209-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-4" data-name="Әдебиет"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>11:50-12:35</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span><span>Абай лирикасы<small>215-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-0-5" data-name="Дене шынықтыру"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>12 қазан, дүйсенбі<b>12:40-13:25</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span><span>Волейбол<small>Спортзал</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-0" data-name="Геометрия"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>08:00-08:45</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span><span>Айқас түзулер<small>302-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-1" data-name="Қазақ тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>08:55-09:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span><span>Мәдени мұра<small>214-каб.</small></span></div>
+    <button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    
+    <button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-2" data-name="Информатика"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>09:55-10:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span><span>Python тіліндегі циклдер<small>401-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-6"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">For циклі<small>Информатика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-3" data-name="Химия"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>10:55-11:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span><span>Химиялық байланыс<small>306-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-4" data-name="Қазақстан тарихы"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>11:50-12:35</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span><span>Ұлы Жібек жолы<small>208-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-1-5" data-name="Орыс тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>13 қазан, сейсенбі<b>12:40-13:25</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span><span>Құрмалас сөйлемдер<small>212-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-0" data-name="Алгебра"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>08:00-08:45</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span><span>Кері функциялар<small>302-каб.</small></span></div>
+    <button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-1" data-name="Қазақ тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>08:55-09:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span><span>Мәдени мұра<small>214-каб.</small></span></div>
+    <button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    
+    <button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-2" data-name="Физика"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>09:55-10:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span><span>Ньютон заңдары<small>305-каб.</small></span></div>
+    <button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="2" class="task-row physics">
+      <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-2"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta">Физика</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>9 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-3" data-name="Қазақстан тарихы"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>10:55-11:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span><span>Ұлы Жібек жолы<small>208-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-4" data-name="Ағылшын тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>11:50-12:35</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span><span>Conditionals<small>312-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-2-5" data-name="Информатика"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>14 қазан, сәрсенбі<b>12:40-13:25</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg></span><span>Python тіліндегі циклдер<small>401-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-6"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">For циклі<small>Информатика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-0" data-name="Ағылшын тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>08:00-08:45</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg></span><span>Conditionals<small>312-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta">Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-1" data-name="Алгебра"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>08:55-09:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg></span><span>Кері функциялар<small>302-каб.</small></span></div>
+    <button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta">Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-2" data-name="География"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>09:55-10:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg></span><span>Табиғат зоналары<small>209-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>12 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-3" data-name="Биология"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>10:55-11:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol geography"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg></span><span>Жасушаның құрылысы<small>206-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-4" data-name="Әдебиет"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>11:50-12:35</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol english"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg></span><span>Абай лирикасы<small>215-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-3-5" data-name="Дене шынықтыру"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>15 қазан, бейсенбі<b>12:40-13:25</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg></span><span>Волейбол<small>Спортзал</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-0" data-name="Қазақ тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>08:00-08:45</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg></span><span>Мәдени мұра<small>214-каб.</small></span></div>
+    <button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span></button>
+    
+    <button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>14 қазан</small></span><b>10 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-1" data-name="Химия"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>08:55-09:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg></span><span>Химиялық байланыс<small>306-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-2" data-name="Геометрия"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>09:55-10:40</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol math"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg></span><span>Айқас түзулер<small>302-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-3" data-name="Физика"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>10:55-11:40</b></div>
+     <h3>БЖБ. Динамика</h3>
+     <div class="subject-detail"><span class="subject-symbol physics"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg></span><span>Ньютон заңдары<small>305-каб.</small></span></div>
+    <button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span></button>
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="2" class="task-row physics">
+      <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-2"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta">Физика</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>9 қазан</small></span><b>9 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-4" data-name="Орыс тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>11:50-12:35</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol lang"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg></span><span>Құрмалас сөйлемдер<small>212-каб.</small></span></div>
+    
+    
+    <button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-lesson-4-5" data-name="Қазақстан тарихы"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>16 қазан, жұма<b>12:40-13:25</b></div>
+     
+     <div class="subject-detail"><span class="subject-symbol history"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg></span><span>Ұлы Жібек жолы<small>208-каб.</small></span></div>
+    
+    <section class="sheet-section"><h3>Үй тапсырмасы</h3><ul class="task-list"><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta">Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul></section>
+    <button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="grades"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open-check"></use></svg><span class="line-main">Бағалар<small>7 қазан</small></span><b>8 / 10</b></button><button class="sheet-line" type="button" data-panel="schedule"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span class="line-main">Апталық сабақ кестесі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-subjects" data-name="Пәндер"><button class="sheet-line" type="button" data-panel="subject-alg"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg><span class="line-main">Алгебра<small>302-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-kaz"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span class="line-main">Қазақ тілі<small>214-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-phy"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg><span class="line-main">Физика<small>305-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-his"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg><span class="line-main">Қазақстан тарихы<small>208-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-eng"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg><span class="line-main">Ағылшын тілі<small>312-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg><span class="line-main">Информатика<small>401-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-geo"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg><span class="line-main">География<small>209-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-bio"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg><span class="line-main">Биология<small>206-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-chem"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg><span class="line-main">Химия<small>306-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-geom"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg><span class="line-main">Геометрия<small>302-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-lit"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg><span class="line-main">Әдебиет<small>215-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-sport"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg><span class="line-main">Дене шынықтыру<small>Спортзал</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-rus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg><span class="line-main">Орыс тілі<small>212-каб.</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-tasks" data-name="Үй тапсырмалары"><div class="task-stat"><span>Орындалды</span><b data-tally>1 / 4</b></div>
+   <div class="track"><span data-completion style="--progress:.25"></span></div>
+   <ul class="task-list"><li data-job="0" class="task-row math">
+      <label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-0"><span class="job-title">№ 124, 125 есептерді шығару</span><small class="job-meta"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg>Алгебра</small></button>
+      <span class="job-due">15 қазан</span>
+    </li><li data-job="1" class="task-row english">
+      <label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-1"><span class="job-title">«My city» эссесін жазу</span><small class="job-meta"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg>Ағылшын тілі</small></button>
+      <span class="job-due">15 қазан</span>
+    </li><li data-job="2" class="task-row physics">
+      <label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-2"><span class="job-title">Ньютон заңдарын қайталау</span><small class="job-meta"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg>Физика</small></button>
+      <span class="job-due">16 қазан</span>
+    </li><li data-job="3" class="task-row history checked">
+      <label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label>
+      <button type="button" class="job-body" data-panel="task-3"><span class="job-title">§ 8 бойынша кестені толтыру</span><small class="job-meta"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg>Қазақстан тарихы</small></button>
+      <span class="job-due">16 қазан</span>
+    </li></ul>
+   <button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Pomodoro таймері</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-task-0" data-name="Алгебра"><div class="task-details"><h3>№ 124, 125 есептерді шығару</h3><p>Оқулықтың 58-беті. Кері функциялардың графиктерін салу.</p>
+    <div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>Тапсыру күні<b>15 қазан</b></div>
+    <div class="task-done" data-job="0"><label class="check"><input type="checkbox" data-toggle="0" aria-label="№ 124, 125 есептерді шығару" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label><span>Орындалды</span></div>
+    <button type="button" class="primary" data-pick="0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg>Таймерге өту</button>
+    </div></template>
+<template id="s-task-1" data-name="Ағылшын тілі"><div class="task-details"><h3>«My city» эссесін жазу</h3><p>Қаладағы сүйікті орныңды сипатта. Көлемі 120 сөзден 150 сөзге дейін.</p>
+    <div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>Тапсыру күні<b>15 қазан</b></div>
+    <div class="task-done" data-job="1"><label class="check"><input type="checkbox" data-toggle="1" aria-label="«My city» эссесін жазу" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label><span>Орындалды</span></div>
+    <button type="button" class="primary" data-pick="1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg>Таймерге өту</button>
+    </div></template>
+<template id="s-task-2" data-name="Физика"><div class="task-details"><h3>Ньютон заңдарын қайталау</h3><p>§ 12-дегі формулаларды жазып, екінші мысалды талдау.</p>
+    <div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>Тапсыру күні<b>16 қазан</b></div>
+    <div class="task-done" data-job="2"><label class="check"><input type="checkbox" data-toggle="2" aria-label="Ньютон заңдарын қайталау" ><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label><span>Орындалды</span></div>
+    <button type="button" class="primary" data-pick="2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg>Таймерге өту</button>
+    </div></template>
+<template id="s-task-3" data-name="Қазақстан тарихы"><div class="task-details"><h3>§ 8 бойынша кестені толтыру</h3><p>Ұлы Жібек жолындағы қалалар мен тауарлар.</p>
+    <div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg>Тапсыру күні<b>16 қазан</b></div>
+    <div class="task-done" data-job="3"><label class="check"><input type="checkbox" data-toggle="3" aria-label="§ 8 бойынша кестені толтыру" checked><span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></span></label><span>Орындалды</span></div>
+    <button type="button" class="primary" data-pick="3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg>Таймерге өту</button>
+    </div></template>
+<template id="s-focus" data-name="Pomodoro таймері"><div class="clock-face">
+    <div class="modes" role="group" aria-label="Таймер режимі">
+      <button type="button" data-min="25" aria-pressed="true">Зейін</button><button type="button" data-min="5" aria-pressed="false">Үзіліс</button><button type="button" data-min="15" aria-pressed="false">Ұзақ үзіліс</button>
+    </div>
+    <div class="clock-value" role="timer" aria-label="Pomodoro" data-clock>25:00</div>
+    <button type="button" class="timer-task" data-panel="pick"><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-dashed"></use></svg><span data-current-task>№ 124, 125 есептерді шығару</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-down"></use></svg></button>
+    <div class="start-controls">
+    <button type="button" class="primary start-btn ts-button" data-play><svg class="ic play-icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-play"></use></svg><svg class="ic pause-icon" width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pause"></use></svg><span>Бастау</span></button>
+    <button type="button" data-reset aria-label="Таймерді қалпына келтіру" title="Таймерді қалпына келтіру" class="icon-btn reset"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-rotate-ccw"></use></svg></button>
+  </div>
+  </div></template>
+<template id="s-pick" data-name="Тапсырманы таңда"><button type="button" class="sheet-line" data-pick="0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg><span class="line-main">№ 124, 125 есептерді шығару<small>Алгебра</small></span><svg class="ic picked" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></button><button type="button" class="sheet-line" data-pick="1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg><span class="line-main">«My city» эссесін жазу<small>Ағылшын тілі</small></span><svg class="ic picked" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></button><button type="button" class="sheet-line" data-pick="2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg><span class="line-main">Ньютон заңдарын қайталау<small>Физика</small></span><svg class="ic picked" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></button><button type="button" class="sheet-line" data-pick="3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg><span class="line-main">§ 8 бойынша кестені толтыру<small>Қазақстан тарихы</small></span><svg class="ic picked" width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-check"></use></svg></button></template>
+<template id="s-notes" data-name="Жазбалар"><button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-6"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">For циклі<small>Информатика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-0" data-name="Алгебра"><article class="note-view"><h3>Кері функция</h3><p>Кері функцияны табу үшін x-ті y арқылы өрнектеп, айнымалылардың орындарын ауыстыр.</p><div class="example">y = 2x + 3    ⟶    y = (x − 3) / 2</div><small>14 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-alg"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg><span class="line-main">Алгебра</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-1" data-name="Физика"><article class="note-view"><h3>Ньютонның екінші заңы</h3><p>Дененің үдеуі қорытқы күшке тура, массасына кері пропорционал.</p><div class="example">F = m × a</div><small>14 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-phy"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg><span class="line-main">Физика</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-2" data-name="География"><article class="note-view"><h3>Биіктік белдеулік</h3><p>Тауларда биіктеген сайын табиғат зоналары ауысады. Іле Алатауының етегі мен альпілік шалғындарын салыстыру.</p><small>12 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-geo"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg><span class="line-main">География</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-3" data-name="Ағылшын тілі"><article class="note-view"><h3>First conditional</h3><p>Болашақта болуы мүмкін оқиға туралы айтамыз. If сөзінен кейін Present Simple қолданылады.</p><div class="example">If it rains, I will stay home.</div><small>14 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-eng"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg><span class="line-main">Ағылшын тілі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-4" data-name="Қазақстан тарихы"><article class="note-view"><h3>Жібек жолы қалалары</h3><p>Тараз бен Отырардың саудадағы рөлін салыстырып, қалаларды картадан белгілеу.</p><small>13 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-his"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg><span class="line-main">Қазақстан тарихы</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-5" data-name="Қазақ тілі"><article class="note-view"><h3>Мәдени мұра</h3><p>Қазақстанның материалдық емес мұрасына мысалдар келтіру.</p><small>13 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-kaz"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span class="line-main">Қазақ тілі</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-note-6" data-name="Информатика"><article class="note-view"><h3>For циклі</h3><p>Аралықтың оң жақ шегі кірмейді.</p><div class="example">list(range(1, 4)) = [1, 2, 3]</div><small>13 қазан</small></article><button class="sheet-line" type="button" data-panel="subject-cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg><span class="line-main">Информатика</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-grades" data-name="Бағалар"><div class="mean"><strong>9,0 <small>/ 10</small></strong><span>Қазан айындағы орташа балл</span></div>
+    <button class="result-row math" type="button" data-panel="subject-alg"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg><span>Алгебра<small>14 қазан</small></span><strong>9<small>/10</small></strong></button><button class="result-row lang" type="button" data-panel="subject-kaz"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span>Қазақ тілі<small>14 қазан</small></span><strong>10<small>/10</small></strong></button><button class="result-row english" type="button" data-panel="subject-eng"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg><span>Ағылшын тілі<small>12 қазан</small></span><strong>8<small>/10</small></strong></button><button class="result-row geography" type="button" data-panel="subject-geo"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg><span>География<small>12 қазан</small></span><strong>9<small>/10</small></strong></button><button class="result-row physics" type="button" data-panel="subject-phy"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg><span>Физика<small>9 қазан</small></span><strong>9<small>/10</small></strong></button><button class="result-row cs" type="button" data-panel="subject-cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg><span>Информатика<small>7 қазан</small></span><strong>10<small>/10</small></strong></button><button class="result-row history" type="button" data-panel="subject-his"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg><span>Қазақстан тарихы<small>7 қазан</small></span><strong>8<small>/10</small></strong></button></template>
+<template id="s-goals" data-name="Мақсаттарым"><div class="goal-line"><span>Аптасына 5 сағат оқу</span><small>3 / 5 сағ</small><div class="track"><span style="--progress:0.6"></span></div></div><div class="goal-line"><span>Физикадан БЖБ-ға дайындалу</span><small>2 / 3 тақырып</small><div class="track"><span style="--progress:0.6666666666666666"></span></div></div><div class="goal-line"><span>80 бет оқу</span><small>52 / 80 бет</small><div class="track"><span style="--progress:0.65"></span></div></div>
+    <button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Таймерге өту</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-exams" data-name="БЖБ және ТЖБ"><button type="button" class="exam-row physics" data-panel="exam-0">
+      <time datetime="2026-10-16"><b>16</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Физика</strong><small>Динамика</small></span>
+      <span class="exam-type">БЖБ</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button type="button" class="exam-row math" data-panel="exam-1">
+      <time datetime="2026-10-20"><b>20</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Алгебра</strong><small>Функциялар және олардың графиктері</small></span>
+      <span class="exam-type">ТЖБ</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button type="button" class="exam-row lang" data-panel="exam-2">
+      <time datetime="2026-10-22"><b>22</b><span>қаз</span></time>
+      <span class="exam-info"><strong>Қазақ тілі</strong><small>І тоқсан</small></span>
+      <span class="exam-type">ТЖБ</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-exam-0" data-name="БЖБ / Физика"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span>16 қазан</span><b>305-каб.</b></div><h3>Динамика</h3>
+   <div class="topics"><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-check"></use></svg>Инерция</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-check"></use></svg>Күш пен үдеу</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Денелердің өзара әрекеттесуі</div></div>
+   <button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Таймерге өту</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-exam-1" data-name="ТЖБ / Алгебра"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span>20 қазан</span><b>302-каб.</b></div><h3>Функциялар және олардың графиктері</h3>
+   <div class="topics"><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle-check"></use></svg>Анықталу облысы</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Графиктер</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Кері функциялар</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Түрлендірулер</div></div>
+   <button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Таймерге өту</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-exam-2" data-name="ТЖБ / Қазақ тілі"><div class="time-row"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-calendar-days"></use></svg><span>22 қазан</span><b>214-каб.</b></div><h3>І тоқсан</h3>
+   <div class="topics"><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Тыңдалым</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Оқылым</div><div><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-circle"></use></svg>Жазылым</div></div>
+   <button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-pen"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="focus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-timer"></use></svg><span class="line-main">Таймерге өту</span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></template>
+<template id="s-search" data-name="Іздеу"><label class="lookup"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-search"></use></svg><input type="search" name="query" autocomplete="off" placeholder="Пән, тапсырма немесе жазба" aria-label="Пән, тапсырма немесе жазба" maxlength="80"></label>
+   <div class="matches"><button class="sheet-line" type="button" data-panel="subject-alg"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-radical"></use></svg><span class="line-main">Алгебра<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-kaz"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-languages"></use></svg><span class="line-main">Қазақ тілі<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-phy"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-atom"></use></svg><span class="line-main">Физика<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-his"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-landmark"></use></svg><span class="line-main">Қазақстан тарихы<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-eng"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-open"></use></svg><span class="line-main">Ағылшын тілі<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-cs"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-monitor"></use></svg><span class="line-main">Информатика<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-geo"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-earth"></use></svg><span class="line-main">География<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-bio"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-leaf"></use></svg><span class="line-main">Биология<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-chem"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-flask-conical"></use></svg><span class="line-main">Химия<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-geom"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-triangle-right"></use></svg><span class="line-main">Геометрия<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-lit"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-book-marked"></use></svg><span class="line-main">Әдебиет<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-sport"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-volleyball"></use></svg><span class="line-main">Дене шынықтыру<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="subject-rus"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-pen-tool"></use></svg><span class="line-main">Орыс тілі<small>Пәндер</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Кері функция<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Ньютонның екінші заңы<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Биіктік белдеулік<small>География</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">First conditional<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-4"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Жібек жолы қалалары<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-5"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">Мәдени мұра<small>Қазақ тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="note-6"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-notebook-text"></use></svg><span class="line-main">For циклі<small>Информатика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="task-0"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-square-check-big"></use></svg><span class="line-main">№ 124, 125 есептерді шығару<small>Алгебра</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="task-1"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-square-check-big"></use></svg><span class="line-main">«My city» эссесін жазу<small>Ағылшын тілі</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="task-2"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-square-check-big"></use></svg><span class="line-main">Ньютон заңдарын қайталау<small>Физика</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button><button class="sheet-line" type="button" data-panel="task-3"><svg class="ic " width="20" height="20" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-square-check-big"></use></svg><span class="line-main">§ 8 бойынша кестені толтыру<small>Қазақстан тарихы</small></span><svg class="ic " width="16" height="16" aria-hidden="true" viewBox="0 0 24 24"><use href="#ico-chevron-right"></use></svg></button></div>
+   <p class="no-results" hidden>Ештеңе табылмады. Пәннің атауын жазып көр.</p></template>
+</body>
+</html>
