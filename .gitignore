@@ -1,0 +1,23 @@
+# Локальные настройки, зависимости и отчёты
+node_modules/
+.openai/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.playwright-cli/
+.hallmark/
+.taste-skill/
+.impeccable/shots/
+.impeccable/config.local.json
+playwright-report/
+test-results/
+/checks/
+/studio/
+/student-os/
+/screens/
+/PRODUCT.md
+/ILLUSTRATIONS.md
+/Student-OS*.zip
